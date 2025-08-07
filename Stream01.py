@@ -4,7 +4,7 @@ import itertools
 
 # بارگذاری واژه‌های معتبر فارسی
 def load_words():
-    with open("C:/Users/Diba/Desktop/new/words.txt", "r", encoding="utf-8") as f:
+    with open("words.txt", "r", encoding="utf-8") as f:
         words = set(word.strip() for word in f.readlines())
     return words
 
